@@ -1,0 +1,3 @@
+transaction_id,customer_id,store_id,transaction_date,transaction_time,total_amount,payment_method,employee_id,update_timestamp
+5001,1001,4001,01-10-2023,10:15:00,1199.98,Credit Card,5001,01-10-2023 10:15
+5002,1002,4002,01-10-2023,14:30:00,799.99,Debit Card,5002,01-10-2023 14:30
